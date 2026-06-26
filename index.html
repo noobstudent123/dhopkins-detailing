@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>D Hopkins Detailing LLC — Mobile Auto Detailing in Louisville, KY</title>
+<meta name="description" content="Professional mobile and in-shop auto detailing in Louisville, KY. Interior, exterior, full details, and headlight restoration. Showroom finish, brought to your driveway. Call 502-345-0918." />
+<meta name="theme-color" content="#0C0E11" />
+<link rel="icon" type="image/png" href="assets/img/favicon.png" />
+<link rel="apple-touch-icon" href="assets/img/favicon.png" />
+
+<!-- Open Graph / social -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="D Hopkins Detailing LLC — Mobile Auto Detailing in Louisville, KY" />
+<meta property="og:description" content="Showroom finish, brought to your driveway. Interior, exterior, full details & headlight restoration. Call 502-345-0918." />
+<meta property="og:image" content="assets/img/og-share.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<!-- Local business structured data (good for local SEO) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoWash",
+  "name": "D Hopkins Detailing LLC",
+  "image": "assets/img/og-share.jpg",
+  "telephone": "+15023450918",
+  "email": "dezhopkins22@gmail.com",
+  "url": "https://dhopkinsdetailing.com/",
+  "slogan": "Your car's beauty is our duty",
+  "priceRange": "$$",
+  "areaServed": { "@type": "City", "name": "Louisville", "addressRegion": "KY" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Louisville", "addressRegion": "KY", "addressCountry": "US" },
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Interior Detailing" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Exterior Detailing" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Deluxe Interior & Exterior Detailing" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Headlight Restoration" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mobile Detailing" } }
+  ]
+}
+</script>
+
+<style>
+/* ============================================================
+   D HOPKINS DETAILING — design tokens
+   Direction: "showroom black + copper" — deep detailing-bay
+   dark where the real car photos shine, clean cool-gray light
+   sections for legible service/process copy. Accent is a warm
+   polished-copper (echoes the orange Harley) instead of the
+   usual neon, paired with cool chrome. Display: Archivo
+   Expanded (wide, badge-like, automotive). Body: Inter.
+   ============================================================ */
+:root{
+  --bg-dark:#0C0E11;
+  --surf-dark:#15181D;
+  --surf-dark-2:#1C2026;
+  --line-dark:rgba(255,255,255,.09);
+  --paper:#F3F5F8;
+  --muted-d:#9aa2ad;
+
+  --bg-light:#EEF0F3;
+  --surf-light:#FFFFFF;
+  --ink:#13161B;
+  --muted-l:#576070;
+  --line-light:rgba(16,18,22,.10);
+
+  --chrome:#C3C9D1;
+  --accent:#E08A2B;
+  --accent-hi:#F5AB58;
+  --accent-deep:#B26A18;
+  --accent-ink:#1b1206;
+
+  --container:1180px;
+  --radius:14px;
+  --radius-sm:9px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --shadow:0 18px 50px -22px rgba(0,0,0,.65);
+  --shadow-light:0 16px 40px -24px rgba(16,18,22,.35);
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  margin:0;
+  background:var(--bg-dark);
+  color:var(--paper);
+  font-family:"Inter",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  font-size:17px;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+
+.wrap{width:100%;max-width:var(--container);margin-inline:auto;padding-inline:22px}
+
+h1,h2,h3{font-family:"Archivo Expanded","Inter",sans-serif;font-weight:800;text-transform:uppercase;line-height:.98;letter-spacing:-.005em;margin:0}
+.eyebrow{font-family:"Inter";font-weight:600;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--accent-hi);margin:0 0 14px}
+p{margin:0 0 1rem}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;gap:.55em;font-weight:600;font-size:.98rem;
+  padding:.85em 1.45em;border-radius:var(--radius-sm);border:1px solid transparent;cursor:pointer;
+  transition:transform .18s var(--ease),box-shadow .2s var(--ease),background .2s var(--ease),border-color .2s;white-space:nowrap;line-height:1}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-primary{background:linear-gradient(180deg,var(--accent-hi),var(--accent));color:var(--accent-ink);
+  box-shadow:0 10px 26px -12px rgba(224,138,43,.75),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px -12px rgba(224,138,43,.9),inset 0 1px 0 rgba(255,255,255,.4)}
+.btn-ghost{background:rgba(255,255,255,.04);color:var(--paper);border-color:var(--line-dark)}
+.btn-ghost:hover{background:rgba(255,255,255,.09);transform:translateY(-2px)}
+.btn-dark{background:var(--ink);color:var(--paper)}
+.btn-dark:hover{transform:translateY(-2px);box-shadow:var(--shadow-light)}
+.btn-lg{font-size:1.05rem;padding:1em 1.7em}
+:focus-visible{outline:3px solid var(--accent-hi);outline-offset:3px;border-radius:6px}
+
+/* ---------- header ---------- */
+.header{position:fixed;inset:0 0 auto 0;z-index:60;transition:background .3s,box-shadow .3s,border-color .3s;
+  border-bottom:1px solid transparent}
+.header.scrolled{background:rgba(11,13,16,.82);backdrop-filter:blur(14px) saturate(1.4);
+  -webkit-backdrop-filter:blur(14px) saturate(1.4);border-bottom-color:var(--line-dark)}
+.nav{display:flex;align-items:center;gap:18px;height:68px}
+.brand{display:flex;align-items:center;gap:11px;font-family:"Archivo Expanded";font-weight:800;text-transform:uppercase;
+  font-size:.95rem;letter-spacing:.01em;margin-right:auto}
+.logo-chip{width:42px;height:42px;border-radius:50%;background:#fff;display:grid;place-items:center;
+  padding:3px;box-shadow:0 0 0 1px rgba(255,255,255,.15),0 6px 16px -8px rgba(0,0,0,.6);flex:none}
+.logo-chip img{width:100%;height:100%;border-radius:50%}
+.brand .sub{display:block;font-family:"Inter";font-weight:500;font-size:.62rem;letter-spacing:.18em;color:var(--muted-d)}
+.nav-links{display:flex;align-items:center;gap:26px}
+.nav-links a{font-size:.95rem;font-weight:500;color:var(--paper);opacity:.82;transition:opacity .2s,color .2s}
+.nav-links a:hover{opacity:1;color:var(--accent-hi)}
+.nav-actions{display:flex;align-items:center;gap:12px}
+.nav-toggle{display:none;background:none;border:1px solid var(--line-dark);border-radius:9px;padding:9px;cursor:pointer}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--paper);margin:4px 0;transition:.25s}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100svh;display:grid;grid-template-columns:1.05fr .95fr;align-items:stretch;
+  padding-top:68px;background:radial-gradient(120% 90% at 0% 0%,#15181d 0%,var(--bg-dark) 55%)}
+.hero-content{display:flex;flex-direction:column;justify-content:center;padding:clamp(28px,5vw,72px) clamp(22px,4vw,60px);
+  max-width:680px;margin-left:auto;width:100%}
+.hero h1{font-size:clamp(2.7rem,6.6vw,5.3rem);font-weight:900;margin-bottom:18px;position:relative;display:inline-block}
+.hero h1 .line2{color:var(--accent)}
+/* gloss sweep on the wordmark */
+.shine{position:relative;display:inline-block;overflow:hidden}
+.shine::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.55) 50%,transparent 62%);
+  transform:translateX(-120%);animation:sweep 2.6s var(--ease) .5s 1}
+@keyframes sweep{to{transform:translateX(120%)}}
+.hero p.lede{font-size:clamp(1.05rem,1.6vw,1.22rem);color:var(--muted-d);max-width:48ch;margin-bottom:30px}
+.hero p.lede b{color:var(--paper);font-weight:600}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-tags{display:flex;gap:10px 22px;flex-wrap:wrap;margin-top:32px;color:var(--muted-d);font-size:.9rem}
+.hero-tags span{display:inline-flex;align-items:center;gap:8px}
+.hero-tags svg{width:16px;height:16px;color:var(--accent-hi)}
+.hero-media{position:relative;overflow:hidden}
+.hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.hero-media::before{content:"";position:absolute;inset:0;z-index:2;
+  background:linear-gradient(90deg,var(--bg-dark) 0%,rgba(12,14,17,.35) 22%,transparent 48%)}
+.hero-media::after{content:"";position:absolute;inset:0;z-index:2;
+  background:linear-gradient(0deg,rgba(12,14,17,.55),transparent 40%)}
+.hero-badge{position:absolute;z-index:3;right:24px;bottom:24px;background:rgba(12,14,17,.7);
+  backdrop-filter:blur(8px);border:1px solid var(--line-dark);border-radius:999px;
+  padding:8px 15px;font-size:.8rem;font-weight:600;letter-spacing:.02em;display:flex;align-items:center;gap:8px}
+.hero-badge .dot{width:8px;height:8px;border-radius:50%;background:var(--accent-hi);box-shadow:0 0 0 4px rgba(245,171,88,.22)}
+
+/* ---------- trust strip ---------- */
+.trust{background:var(--surf-dark);border-block:1px solid var(--line-dark)}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding-block:26px}
+.trust-item{display:flex;align-items:center;gap:13px}
+.trust-item svg{width:26px;height:26px;color:var(--accent);flex:none}
+.trust-item b{display:block;font-size:.96rem;font-weight:600}
+.trust-item span{font-size:.82rem;color:var(--muted-d)}
+
+/* ---------- section scaffolding ---------- */
+.section{padding-block:clamp(64px,9vw,108px)}
+.section-light{background:var(--bg-light);color:var(--ink)}
+.section-head{max-width:720px;margin-bottom:clamp(34px,5vw,56px)}
+.section-head.center{margin-inline:auto;text-align:center}
+.section h2{font-size:clamp(2rem,4.6vw,3.3rem)}
+.section-light .eyebrow{color:var(--accent-deep)}
+.section-head p{margin-top:16px;font-size:1.08rem}
+.section-light .section-head p{color:var(--muted-l)}
+.section-dark .section-head p{color:var(--muted-d)}
+
+/* ---------- services ---------- */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc{position:relative;display:flex;flex-direction:column;background:var(--surf-light);border:1px solid var(--line-light);border-radius:var(--radius);
+  padding:28px 26px 26px;overflow:hidden;transition:transform .22s var(--ease),box-shadow .22s var(--ease),border-color .22s}
+.svc::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--accent),var(--accent-hi));
+  transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.svc:hover{transform:translateY(-5px);box-shadow:var(--shadow-light);border-color:transparent}
+.svc:hover::before{transform:scaleX(1)}
+.svc-ico{width:46px;height:46px;border-radius:11px;display:grid;place-items:center;margin-bottom:16px;
+  background:linear-gradient(180deg,#fff,#f0ede7);border:1px solid var(--line-light);color:var(--accent-deep)}
+.svc-ico svg{width:24px;height:24px}
+.svc .code{font-size:.72rem;font-weight:700;letter-spacing:.16em;color:var(--accent-deep);text-transform:uppercase}
+.svc h3{font-size:1.18rem;margin:3px 0 10px;color:var(--ink)}
+.svc p{font-size:.95rem;color:var(--muted-l);margin-bottom:14px}
+.svc ul{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:7px}
+.svc li{font-size:.88rem;color:var(--muted-l);display:flex;gap:9px;align-items:flex-start}
+.svc li svg{width:15px;height:15px;color:var(--accent);flex:none;margin-top:3px}
+.svc .quote-link{margin-top:auto;font-weight:600;font-size:.92rem;color:var(--ink);display:inline-flex;align-items:center;gap:7px;background:none;border:0;cursor:pointer;padding:0}
+.svc .quote-link svg{width:16px;height:16px;transition:transform .2s}
+.svc .quote-link:hover svg{transform:translateX(4px)}
+.svc.featured{background:linear-gradient(180deg,#1a1d22,#15181d);border-color:transparent;color:var(--paper);
+  box-shadow:0 22px 50px -26px rgba(0,0,0,.7)}
+.svc.featured::before{transform:scaleX(1)}
+.svc.featured h3{color:var(--paper)} .svc.featured p,.svc.featured li{color:var(--muted-d)}
+.svc.featured .svc-ico{background:rgba(224,138,43,.14);border-color:rgba(224,138,43,.3);color:var(--accent-hi)}
+.svc.featured .quote-link{color:var(--accent-hi)}
+.svc .tag{position:absolute;top:18px;right:18px;background:var(--accent);color:var(--accent-ink);
+  font-size:.66rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:999px}
+
+/* ---------- before / after ---------- */
+.ba-layout{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,60px);align-items:center}
+.ba{position:relative;width:100%;max-width:560px;aspect-ratio:1/1;border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line-dark);box-shadow:var(--shadow);user-select:none;touch-action:pan-y;cursor:ew-resize}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba .after-layer{clip-path:inset(0 0 0 var(--pos,50%))}
+.ba .chip{position:absolute;top:14px;z-index:4;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  padding:5px 11px;border-radius:999px;background:rgba(12,14,17,.72);backdrop-filter:blur(6px);border:1px solid var(--line-dark)}
+.ba .chip-before{left:14px} .ba .chip-after{right:14px;color:var(--accent-hi)}
+.ba-handle{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:2px;background:var(--accent-hi);z-index:5;transform:translateX(-1px);pointer-events:none}
+.ba-knob{position:absolute;top:50%;left:var(--pos,50%);transform:translate(-50%,-50%);z-index:6;width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(180deg,var(--accent-hi),var(--accent));display:grid;place-items:center;color:var(--accent-ink);
+  box-shadow:0 8px 20px -6px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.4);pointer-events:none}
+.ba-knob svg{width:22px;height:22px}
+.ba-range{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba-copy h3{font-size:clamp(1.6rem,3vw,2.3rem);margin-bottom:14px}
+.ba-copy p{color:var(--muted-d)}
+.ba-copy .hint{font-size:.85rem;color:var(--muted-d);display:inline-flex;align-items:center;gap:8px;margin-top:6px}
+.ba-copy .hint svg{width:16px;height:16px;color:var(--accent-hi)}
+.ba-steps{list-style:none;margin:22px 0;padding:0;display:grid;gap:10px}
+.ba-steps li{display:flex;gap:11px;align-items:flex-start;color:var(--paper);font-size:.96rem}
+.ba-steps svg{width:18px;height:18px;color:var(--accent);flex:none;margin-top:3px}
+
+/* ---------- gallery ---------- */
+.gallery{columns:3;column-gap:16px}
+.gallery figure{margin:0 0 16px;break-inside:avoid;position:relative;border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line-dark);cursor:zoom-in;background:var(--surf-dark)}
+.gallery img{width:100%;transition:transform .5s var(--ease)}
+.gallery figure:hover img{transform:scale(1.05)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;font-size:.82rem;font-weight:600;
+  letter-spacing:.02em;background:linear-gradient(0deg,rgba(8,9,11,.86),transparent);opacity:0;transform:translateY(8px);
+  transition:opacity .25s,transform .25s}
+.gallery figure:hover figcaption{opacity:1;transform:none}
+
+/* ---------- process ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
+.step{position:relative;padding:30px 22px;border-radius:var(--radius);background:var(--surf-light);
+  border:1px solid var(--line-light)}
+.step .num{font-family:"Archivo Expanded";font-weight:900;font-size:2.6rem;line-height:1;color:var(--accent);
+  -webkit-text-stroke:0;opacity:.95}
+.step h3{font-size:1.05rem;margin:12px 0 8px;color:var(--ink)}
+.step p{font-size:.92rem;color:var(--muted-l);margin:0}
+
+/* ---------- booking / contact ---------- */
+.book-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,64px);align-items:start}
+.book-info h2{font-size:clamp(2rem,4.4vw,3rem);margin-bottom:18px}
+.book-info p{color:var(--muted-d);margin-bottom:26px;max-width:42ch}
+.contact-rows{display:grid;gap:14px;margin-bottom:30px}
+.contact-row{display:flex;align-items:center;gap:14px}
+.contact-row .ci{width:44px;height:44px;border-radius:11px;background:var(--surf-dark-2);border:1px solid var(--line-dark);
+  display:grid;place-items:center;color:var(--accent-hi);flex:none}
+.contact-row .ci svg{width:20px;height:20px}
+.contact-row .cl{font-size:.78rem;color:var(--muted-d);letter-spacing:.04em}
+.contact-row a,.contact-row b{font-size:1.05rem;font-weight:600;color:var(--paper)}
+.contact-row a:hover{color:var(--accent-hi)}
+
+.form{background:var(--surf-dark);border:1px solid var(--line-dark);border-radius:var(--radius);padding:clamp(22px,3vw,34px);box-shadow:var(--shadow)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:flex;flex-direction:column;gap:7px}
+.field.full{grid-column:1/-1}
+.field label{font-size:.82rem;font-weight:600;color:var(--paper);letter-spacing:.01em}
+.field label .req{color:var(--accent-hi)}
+.field input,.field select,.field textarea{font-family:inherit;font-size:.98rem;color:var(--paper);
+  background:var(--bg-dark);border:1px solid var(--line-dark);border-radius:var(--radius-sm);padding:12px 14px;
+  transition:border-color .2s,box-shadow .2s;width:100%}
+.field textarea{resize:vertical;min-height:96px}
+.field select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%239aa2ad' stroke-width='2.5'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:38px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--accent);
+  box-shadow:0 0 0 3px rgba(224,138,43,.22)}
+.field input::placeholder,.field textarea::placeholder{color:#6b7280}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-submit{margin-top:8px}
+.form-foot{font-size:.8rem;color:var(--muted-d);margin-top:14px}
+.form-status{margin-top:16px;padding:13px 16px;border-radius:var(--radius-sm);font-size:.92rem;font-weight:500;display:none}
+.form-status.show{display:block}
+.form-status.ok{background:rgba(46,160,90,.14);border:1px solid rgba(46,160,90,.4);color:#7fe0a6}
+.form-status.err{background:rgba(214,69,69,.12);border:1px solid rgba(214,69,69,.4);color:#f0a3a3}
+
+/* ---------- footer ---------- */
+.footer{background:#090A0C;border-top:1px solid var(--line-dark);padding-block:48px 30px}
+.footer-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;margin-bottom:32px}
+.footer .brand{margin-right:0}
+.footer-tag{color:var(--muted-d);font-size:.95rem;margin-top:14px;max-width:34ch;font-style:italic}
+.footer-col h4{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-d);margin:0 0 14px;font-weight:600;font-family:"Inter"}
+.footer-col a,.footer-col p{display:block;color:var(--paper);opacity:.82;font-size:.95rem;margin:0 0 9px;transition:opacity .2s,color .2s}
+.footer-col a:hover{opacity:1;color:var(--accent-hi)}
+.footer-cols{display:flex;gap:54px;flex-wrap:wrap}
+.footer-bottom{border-top:1px solid var(--line-dark);padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  color:var(--muted-d);font-size:.84rem}
+
+/* ---------- mobile sticky action bar ---------- */
+.mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:55;display:none;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  background:rgba(11,13,16,.92);backdrop-filter:blur(12px);border-top:1px solid var(--line-dark)}
+.mobile-bar .btn{flex:1;justify-content:center}
+
+/* ---------- lightbox ---------- */
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(6,7,9,.94);display:none;align-items:center;justify-content:center;padding:20px}
+.lightbox.open{display:flex}
+.lightbox img{max-width:92vw;max-height:82vh;border-radius:10px;box-shadow:0 30px 80px -20px rgba(0,0,0,.8)}
+.lb-cap{position:absolute;bottom:24px;left:0;right:0;text-align:center;color:var(--paper);font-weight:600;font-size:.95rem}
+.lb-btn{position:absolute;background:rgba(255,255,255,.08);border:1px solid var(--line-dark);color:#fff;width:48px;height:48px;
+  border-radius:50%;display:grid;place-items:center;cursor:pointer;transition:background .2s}
+.lb-btn:hover{background:rgba(255,255,255,.18)}
+.lb-btn svg{width:22px;height:22px}
+.lb-close{top:20px;right:20px} .lb-prev{left:16px;top:50%;transform:translateY(-50%)} .lb-next{right:16px;top:50%;transform:translateY(-50%)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  .shine::after{display:none}
+  .gallery figure:hover img{transform:none}
+}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .gallery{columns:2}
+}
+@media (max-width:860px){
+  .nav-links{display:none}
+  .nav-links.open{display:flex;position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;
+    background:rgba(11,13,16,.97);backdrop-filter:blur(14px);border-bottom:1px solid var(--line-dark);padding:8px 22px 18px}
+  .nav-links.open a{padding:13px 0;border-bottom:1px solid var(--line-dark);opacity:.92}
+  .nav-toggle{display:block}
+  .nav-actions .btn-call-text{display:none}
+  .hero{grid-template-columns:1fr;min-height:auto}
+  .hero-content{max-width:none;order:2;padding:38px 22px 46px}
+  .hero-media{order:1;height:54vh;min-height:340px}
+  .hero-media::before{background:linear-gradient(0deg,var(--bg-dark) 2%,rgba(12,14,17,.2) 38%,transparent 70%)}
+  .trust .wrap{grid-template-columns:1fr 1fr;gap:22px 18px}
+  .ba-layout{grid-template-columns:1fr;gap:34px}
+  .ba{max-width:none;margin-inline:auto}
+  .book-layout{grid-template-columns:1fr}
+  .mobile-bar{display:flex}
+  body{padding-bottom:74px}
+}
+@media (max-width:560px){
+  .svc-grid{grid-template-columns:1fr}
+  .gallery{columns:1}
+  .form-grid{grid-template-columns:1fr}
+  .trust .wrap{grid-template-columns:1fr}
+  .footer-cols{gap:34px}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="wrap nav">
+    <a href="#top" class="brand" aria-label="D Hopkins Detailing home">
+      <span class="logo-chip"><img src="assets/img/logo.png" alt="D Hopkins Detailing LLC logo" /></span>
+      <span>D Hopkins Detailing<span class="sub">Louisville, KY</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#results">Results</a>
+      <a href="#work">Our Work</a>
+      <a href="#process">How It Works</a>
+      <a href="#book">Book</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="tel:5023450918" class="btn btn-primary">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span class="btn-call-text">502-345-0918</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<a id="top"></a>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-content">
+    <p class="eyebrow reveal">Mobile &amp; In-Shop Detailing · Louisville, KY</p>
+    <h1 class="reveal"><span class="shine">Your car's beauty</span><br><span class="line2">is our duty</span></h1>
+    <p class="lede reveal">Hand-finished interior and exterior detailing that brings the shine back to anything you drive — <b>daily drivers, show cars, trucks, and motorcycles.</b> We come to you, or you bring it to us.</p>
+    <div class="hero-cta reveal">
+      <a href="#book" class="btn btn-primary btn-lg">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        Book a detail
+      </a>
+      <a href="#services" class="btn btn-ghost btn-lg">See services</a>
+    </div>
+    <div class="hero-tags reveal">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>We come to you</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Locally owned</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 16H9m10 0h2.5a1.5 1.5 0 0 0 1.5-1.5v-4l-3-4H3v9.5A1.5 1.5 0 0 0 4.5 16H7"/><circle cx="6.5" cy="16.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/></svg>Interior &amp; exterior</span>
+    </div>
+  </div>
+  <div class="hero-media">
+    <img src="assets/img/corvette-c8-front.jpg" alt="Freshly detailed black Chevrolet Corvette C8 with a deep, glossy finish" />
+    <div class="hero-badge"><span class="dot"></span>Real customer car · just detailed</div>
+  </div>
+</section>
+
+<!-- ============ TRUST STRIP ============ -->
+<section class="trust">
+  <div class="wrap">
+    <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 16H9m10 0h2.5a1.5 1.5 0 0 0 1.5-1.5v-4l-3-4H3v9.5A1.5 1.5 0 0 0 4.5 16H7"/><circle cx="6.5" cy="16.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/></svg><div><b>Mobile service</b><span>We bring the gear to you</span></div></div>
+    <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>Every vehicle</b><span>Cars, trucks, bikes &amp; more</span></div></div>
+    <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 8 8 10 4.5-2 8-5 8-10V6z"/></svg><div><b>Done right</b><span>Detail-obsessed, every time</span></div></div>
+    <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><div><b>Louisville, KY</b><span>&amp; surrounding areas</span></div></div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section section-light" id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">What we do</p>
+      <h2>Detailing packages</h2>
+      <p>From a quick interior refresh to a full inside-and-out transformation. Pick what your vehicle needs — or tell us and we'll point you the right way.</p>
+    </div>
+    <div class="svc-grid">
+
+      <article class="svc reveal">
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11V6a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3v5"/><path d="M5 11h11a3 3 0 0 1 3 3v4H7a2 2 0 0 1-2-2z"/><path d="M7 18v2M17 18v2"/></svg></div>
+        <span class="code">I-Detail</span>
+        <h3>Interior Detailing</h3>
+        <p>A deep clean and reset of your cabin — every surface refreshed to like-new.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Vacuum carpets, seats &amp; trunk</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Dash, console, vents &amp; door panels</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Interior glass &amp; spot treatment</li>
+        </ul>
+        <button class="quote-link" data-service="I-Detail (Interior)">Get a quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </article>
+
+      <article class="svc reveal">
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l1.5-4.5A2 2 0 0 1 8.4 7h7.2a2 2 0 0 1 1.9 1.5L19 13"/><path d="M3 13h18v4a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-1H7v1a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M7 16h.01M17 16h.01"/></svg></div>
+        <span class="code">E-Detail</span>
+        <h3>Exterior Detailing</h3>
+        <p>Strip away dirt and contaminants, then protect the paint with a proper finish.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Hand wash, dry &amp; clay bar</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Wheels, tires &amp; wheel wells</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Polish &amp; wax / sealant</li>
+        </ul>
+        <button class="quote-link" data-service="E-Detail (Exterior)">Get a quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </article>
+
+      <article class="svc featured reveal">
+        <span class="tag">Most popular</span>
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 5 5.6.8-4 4 1 5.6-5-2.7-5 2.7 1-5.6-4-4 5.6-.8z"/></svg></div>
+        <span class="code">D-Detail</span>
+        <h3>Deluxe — In &amp; Out</h3>
+        <p>The full package. Interior and exterior, top to bottom, for a true showroom finish.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Everything in Interior + Exterior</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Inside-and-out, edge to edge</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Best value for a full reset</li>
+        </ul>
+        <button class="quote-link" data-service="D-Detail (Deluxe In &amp; Out)">Get a quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </article>
+
+      <article class="svc reveal">
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.6 1 1.2 1 2.5h6c0-1.3.3-1.9 1-2.5A6 6 0 0 0 12 3z"/></svg></div>
+        <span class="code">Restore</span>
+        <h3>Headlight Restoration</h3>
+        <p>Clear up cloudy, yellowed headlights with a multi-step restore — safer night driving, fresher look.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Clean, sand &amp; polish</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Removes haze &amp; yellowing</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>UV-protective finish coat</li>
+        </ul>
+        <button class="quote-link" data-service="Headlight Restoration">Get a quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </article>
+
+      <article class="svc reveal">
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 16H9m10 0h2.5a1.5 1.5 0 0 0 1.5-1.5v-4l-3-4H3v9.5A1.5 1.5 0 0 0 4.5 16H7"/><circle cx="6.5" cy="16.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/></svg></div>
+        <span class="code">Mobile</span>
+        <h3>Mobile Detailing</h3>
+        <p>Can't make it out? We bring the full setup to your home or office and detail on-site.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>All equipment &amp; supplies included</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Home or office, on your schedule</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Same quality, more convenient</li>
+        </ul>
+        <button class="quote-link" data-service="Mobile Detailing">Get a quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </article>
+
+      <article class="svc reveal" style="display:flex;flex-direction:column;justify-content:center;background:linear-gradient(160deg,#fff,#f3f1ec)">
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12h8M12 8v8"/><circle cx="12" cy="12" r="9"/></svg></div>
+        <h3 style="margin-bottom:10px">Not sure what you need?</h3>
+        <p>Tell us your vehicle and what's bugging you about it. You'll get a quick, no-pressure quote.</p>
+        <button class="quote-link" data-service="Not sure — help me choose">Ask for a quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </article>
+
+    </div>
+    <p class="reveal" style="margin-top:26px;font-size:.92rem;color:var(--muted-l)">Pricing depends on your vehicle's size and condition — send a few details and you'll get a fast quote.</p>
+  </div>
+</section>
+
+<!-- ============ BEFORE / AFTER ============ -->
+<section class="section section-dark" id="results">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Real results</p>
+      <h2>Drag to see the difference</h2>
+      <p>This is an actual customer's Corvette — cloudy, oxidized headlight on the left, fully restored and clear on the right. Same car, same day.</p>
+    </div>
+    <div class="ba-layout">
+      <div class="ba" id="ba" aria-label="Before and after headlight restoration comparison">
+        <span class="chip chip-before">Before</span>
+        <span class="chip chip-after">After</span>
+        <img class="before-layer" src="assets/img/ba-before.jpg" alt="Cloudy, oxidized headlight and dull paint before detailing" />
+        <img class="after-layer" src="assets/img/ba-after.jpg" alt="Clear, restored headlight and glossy paint after detailing" />
+        <div class="ba-handle" id="baHandle"></div>
+        <div class="ba-knob" id="baKnob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></div>
+        <input class="ba-range" id="baRange" type="range" min="0" max="100" value="50" step="0.5" aria-label="Reveal the after image" />
+      </div>
+      <div class="ba-copy reveal">
+        <h3>Restored, not replaced</h3>
+        <p>Foggy headlights aren't just ugly — they cut your light output at night. A proper restoration brings back clarity and adds a protective coat, for a fraction of the cost of new housings.</p>
+        <ul class="ba-steps">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Multi-step clean, sand &amp; polish</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Removes years of haze and yellowing</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Sealed with UV protection to last</li>
+        </ul>
+        <a href="#book" class="btn btn-primary">Book a restoration</a>
+        <p class="hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>Drag the slider or use arrow keys</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="section section-dark" id="work" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Our work</p>
+      <h2>Finished in the wild</h2>
+      <p>No stock photos. Every one of these is a real vehicle we detailed — from show cars and motorcycles to the daily driver in your driveway.</p>
+    </div>
+    <div class="gallery" id="gallery">
+      <figure data-cap="Corvette C8 · deluxe detail"><img src="assets/img/corvette-c8-front.jpg" alt="Detailed black Corvette C8, front three-quarter view" loading="lazy"><figcaption>Corvette C8 · Deluxe detail</figcaption></figure>
+      <figure data-cap="Toyota Camry TRD · exterior"><img src="assets/img/camry-trd.jpg" alt="Detailed white Toyota Camry TRD" loading="lazy"><figcaption>Camry TRD · Exterior</figcaption></figure>
+      <figure data-cap="Harley-Davidson Limited · full detail"><img src="assets/img/harley-limited.jpg" alt="Detailed orange and black Harley-Davidson Limited touring motorcycle" loading="lazy"><figcaption>Harley-Davidson · Full detail</figcaption></figure>
+      <figure data-cap="BMW 3 Series · exterior"><img src="assets/img/bmw-3series.jpg" alt="Detailed white BMW 3 Series with water beading on paint" loading="lazy"><figcaption>BMW 3 Series · Exterior</figcaption></figure>
+      <figure data-cap="Jeep Cherokee · interior"><img src="assets/img/jeep-interior.jpg" alt="Cleaned interior of a red Jeep Cherokee with detailed dashboard and floor mats" loading="lazy"><figcaption>Jeep Cherokee · Interior</figcaption></figure>
+      <figure data-cap="Corvette C8 · side profile"><img src="assets/img/corvette-c8-side.jpg" alt="Detailed black Corvette C8 side profile" loading="lazy"><figcaption>Corvette C8 · Side</figcaption></figure>
+      <figure data-cap="Harley-Davidson · chrome &amp; paint"><img src="assets/img/harley-white.jpg" alt="Detailed white and black Harley-Davidson with polished chrome" loading="lazy"><figcaption>Harley-Davidson · Chrome</figcaption></figure>
+      <figure data-cap="Ford Escape · exterior"><img src="assets/img/ford-escape.jpg" alt="Detailed white Ford Escape SUV" loading="lazy"><figcaption>Ford Escape · Exterior</figcaption></figure>
+      <figure data-cap="Kia Soul · exterior"><img src="assets/img/kia-soul.jpg" alt="Detailed gray Kia Soul" loading="lazy"><figcaption>Kia Soul · Exterior</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="section section-light" id="process">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">How it works</p>
+      <h2>Booked in four steps</h2>
+      <p>No app, no runaround. Reach out, we lock in the details, and your vehicle gets the treatment.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="num">1</div><h3>Reach out</h3><p>Call, text, or send the form with your vehicle and what you're after.</p></div>
+      <div class="step reveal"><div class="num">2</div><h3>Get your quote</h3><p>We confirm the package, price, and a time that works — mobile or in-shop.</p></div>
+      <div class="step reveal"><div class="num">3</div><h3>We detail it</h3><p>We show up on time and put in the work, inside, outside, or both.</p></div>
+      <div class="step reveal"><div class="num">4</div><h3>Drive away clean</h3><p>You get back a vehicle that looks, smells, and feels brand new.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BOOKING / CONTACT ============ -->
+<section class="section section-dark" id="book">
+  <div class="wrap book-layout">
+    <div class="book-info reveal">
+      <p class="eyebrow">Book a detail</p>
+      <h2>Let's get your car right</h2>
+      <p>Fill out the form and you'll hear back to confirm your appointment and quote. Prefer to talk? Call or text anytime.</p>
+      <div class="contact-rows">
+        <div class="contact-row">
+          <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          <div><div class="cl">Call or text</div><a href="tel:5023450918">502-345-0918</a></div>
+        </div>
+        <div class="contact-row">
+          <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+          <div><div class="cl">Email</div><a href="mailto:dezhopkins22@gmail.com">dezhopkins22@gmail.com</a></div>
+        </div>
+        <div class="contact-row">
+          <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <div><div class="cl">Service area</div><b>Louisville, KY &amp; surrounding</b></div>
+        </div>
+      </div>
+    </div>
+
+    <form class="form reveal" id="bookForm" novalidate>
+      <div class="form-grid">
+        <div class="field">
+          <label for="name">Full name <span class="req">*</span></label>
+          <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required />
+        </div>
+        <div class="field">
+          <label for="phone">Phone <span class="req">*</span></label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(502) 000-0000" required />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@email.com" />
+        </div>
+        <div class="field">
+          <label for="vehicle">Vehicle (year / make / model)</label>
+          <input id="vehicle" name="vehicle" type="text" placeholder="2018 Toyota Camry" />
+        </div>
+        <div class="field full">
+          <label for="service">Service <span class="req">*</span></label>
+          <select id="service" name="service" required>
+            <option value="" disabled selected>Select a service</option>
+            <option>I-Detail (Interior)</option>
+            <option>E-Detail (Exterior)</option>
+            <option>D-Detail (Deluxe In &amp; Out)</option>
+            <option>Headlight Restoration</option>
+            <option>Mobile Detailing</option>
+            <option>Not sure — help me choose</option>
+          </select>
+        </div>
+        <div class="field full">
+          <label for="message">Anything else?</label>
+          <textarea id="message" name="message" placeholder="Stains, pet hair, mobile vs. shop, preferred days/times..."></textarea>
+        </div>
+      </div>
+      <!-- honeypot (spam trap) -->
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" />
+      <div class="form-submit">
+        <button type="submit" class="btn btn-primary btn-lg" id="submitBtn" style="width:100%;justify-content:center">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4 20-7z"/></svg>
+          Send my request
+        </button>
+      </div>
+      <p class="form-foot">By submitting, you agree to be contacted about your detailing request. We never share your info.</p>
+      <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <a href="#top" class="brand">
+          <span class="logo-chip"><img src="assets/img/logo.png" alt="D Hopkins Detailing LLC logo" /></span>
+          <span>D Hopkins Detailing<span class="sub">LLC · Louisville, KY</span></span>
+        </a>
+        <p class="footer-tag">"Your car's beauty is our duty."</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="#services">Interior detailing</a>
+          <a href="#services">Exterior detailing</a>
+          <a href="#services">Deluxe in &amp; out</a>
+          <a href="#services">Headlight restoration</a>
+          <a href="#services">Mobile detailing</a>
+        </div>
+        <div class="footer-col">
+          <h4>Get in touch</h4>
+          <a href="tel:5023450918">502-345-0918</a>
+          <a href="mailto:dezhopkins22@gmail.com">dezhopkins22@gmail.com</a>
+          <p>Louisville, KY &amp; surrounding</p>
+          <p>By appointment</p>
+          <a href="#book">Book a detail →</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> D Hopkins Detailing LLC. All rights reserved.</span>
+      <span>Mobile &amp; in-shop auto detailing · Louisville, Kentucky</span>
+    </div>
+  </div>
+</footer>
+
+<!-- mobile sticky action bar -->
+<div class="mobile-bar">
+  <a href="tel:5023450918" class="btn btn-ghost"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a>
+  <a href="#book" class="btn btn-primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book now</a>
+</div>
+
+<!-- lightbox -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+  <img id="lbImg" src="" alt="" />
+  <div class="lb-cap" id="lbCap"></div>
+</div>
+
+<script>
+/* ============================================================
+   FORM EMAIL DELIVERY  —  IMPORTANT, READ THIS
+   ------------------------------------------------------------
+   Submissions are emailed straight to dezhopkins22@gmail.com
+   via Web3Forms (free, no account needed).
+
+   ONE-TIME SETUP (about 30 seconds):
+     1. Go to  https://web3forms.com
+     2. Enter the email:  dezhopkins22@gmail.com
+     3. Check that inbox for the "Access Key" they send you
+     4. Paste that key below, replacing YOUR_ACCESS_KEY_HERE
+     5. Re-deploy the site.
+
+   Until the key is added, the form falls back to opening the
+   visitor's email app addressed to dezhopkins22@gmail.com so
+   no lead is ever lost.
+   ============================================================ */
+const WEB3FORMS_ACCESS_KEY = "YOUR_ACCESS_KEY_HERE";
+const LEAD_EMAIL = "dezhopkins22@gmail.com";
+
+(function () {
+  "use strict";
+
+  /* year */
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  /* header scroll state */
+  const header = document.getElementById("header");
+  const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 24);
+  onScroll(); window.addEventListener("scroll", onScroll, { passive: true });
+
+  /* mobile nav */
+  const toggle = document.getElementById("navToggle");
+  const links = document.getElementById("navLinks");
+  toggle.addEventListener("click", () => {
+    const open = links.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", open);
+  });
+  links.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+    links.classList.remove("open"); toggle.setAttribute("aria-expanded", false);
+  }));
+
+  /* service "get a quote" -> preselect + scroll */
+  const serviceSel = document.getElementById("service");
+  document.querySelectorAll(".quote-link").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const want = btn.getAttribute("data-service");
+      [...serviceSel.options].forEach(o => { if (o.text === want || o.value === want) serviceSel.value = o.value || o.text; });
+      document.getElementById("book").scrollIntoView({ behavior: "smooth" });
+      setTimeout(() => document.getElementById("name").focus(), 600);
+    });
+  });
+
+  /* reveal on scroll */
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+  document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+
+  /* ---------- before / after slider ---------- */
+  const ba = document.getElementById("ba");
+  const range = document.getElementById("baRange");
+  const after = ba.querySelector(".after-layer");
+  const handle = document.getElementById("baHandle");
+  const knob = document.getElementById("baKnob");
+  function setPos(p) {
+    p = Math.max(0, Math.min(100, p));
+    after.style.clipPath = "inset(0 0 0 " + p + "%)";
+    handle.style.left = p + "%"; knob.style.left = p + "%"; range.value = p;
+  }
+  setPos(50);
+  range.addEventListener("input", () => setPos(parseFloat(range.value)));
+  let dragging = false;
+  const posFromEvent = (clientX) => {
+    const r = ba.getBoundingClientRect();
+    return ((clientX - r.left) / r.width) * 100;
+  };
+  const start = (x) => { dragging = true; setPos(posFromEvent(x)); };
+  const move = (x) => { if (dragging) setPos(posFromEvent(x)); };
+  const end = () => { dragging = false; };
+  ba.addEventListener("pointerdown", e => { e.preventDefault(); start(e.clientX); });
+  window.addEventListener("pointermove", e => move(e.clientX));
+  window.addEventListener("pointerup", end);
+
+  /* ---------- lightbox ---------- */
+  const figs = [...document.querySelectorAll("#gallery figure")];
+  const lb = document.getElementById("lightbox");
+  const lbImg = document.getElementById("lbImg");
+  const lbCap = document.getElementById("lbCap");
+  let idx = 0;
+  const show = (i) => {
+    idx = (i + figs.length) % figs.length;
+    const fig = figs[idx];
+    lbImg.src = fig.querySelector("img").src;
+    lbImg.alt = fig.querySelector("img").alt;
+    lbCap.textContent = fig.getAttribute("data-cap") || "";
+  };
+  const open = (i) => { show(i); lb.classList.add("open"); lb.setAttribute("aria-hidden", "false"); document.body.style.overflow = "hidden"; };
+  const close = () => { lb.classList.remove("open"); lb.setAttribute("aria-hidden", "true"); document.body.style.overflow = ""; };
+  figs.forEach((f, i) => f.addEventListener("click", () => open(i)));
+  document.getElementById("lbClose").addEventListener("click", close);
+  document.getElementById("lbNext").addEventListener("click", () => show(idx + 1));
+  document.getElementById("lbPrev").addEventListener("click", () => show(idx - 1));
+  lb.addEventListener("click", e => { if (e.target === lb) close(); });
+  window.addEventListener("keydown", e => {
+    if (!lb.classList.contains("open")) return;
+    if (e.key === "Escape") close();
+    if (e.key === "ArrowRight") show(idx + 1);
+    if (e.key === "ArrowLeft") show(idx - 1);
+  });
+
+  /* ---------- form submit ---------- */
+  const form = document.getElementById("bookForm");
+  const statusEl = document.getElementById("formStatus");
+  const submitBtn = document.getElementById("submitBtn");
+
+  const setStatus = (msg, ok) => {
+    statusEl.textContent = msg;
+    statusEl.className = "form-status show " + (ok ? "ok" : "err");
+  };
+  const mailtoFallback = (d) => {
+    const body = `New detailing request%0D%0A%0D%0AName: ${d.name}%0D%0APhone: ${d.phone}%0D%0AEmail: ${d.email}%0D%0AVehicle: ${d.vehicle}%0D%0AService: ${d.service}%0D%0ADetails: ${d.message}`;
+    window.location.href = `mailto:${LEAD_EMAIL}?subject=${encodeURIComponent("New detail request — " + d.name)}&body=${body}`;
+  };
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (form.botcheck && form.botcheck.checked) return; // bot
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+
+    const d = {
+      name: form.name.value.trim(),
+      phone: form.phone.value.trim(),
+      email: form.email.value.trim(),
+      vehicle: form.vehicle.value.trim(),
+      service: form.service.value,
+      message: form.message.value.trim()
+    };
+
+    // No key yet -> never lose the lead: open their email app pre-filled.
+    if (!WEB3FORMS_ACCESS_KEY || WEB3FORMS_ACCESS_KEY === "YOUR_ACCESS_KEY_HERE") {
+      setStatus("Opening your email app to send this request…", true);
+      mailtoFallback(d);
+      return;
+    }
+
+    submitBtn.disabled = true;
+    const original = submitBtn.innerHTML;
+    submitBtn.innerHTML = "Sending…";
+
+    try {
+      const payload = {
+        access_key: WEB3FORMS_ACCESS_KEY,
+        subject: "New detail request — " + d.name,
+        from_name: "D Hopkins Detailing website",
+        name: d.name, phone: d.phone, email: d.email || "(not provided)",
+        vehicle: d.vehicle || "(not provided)", service: d.service,
+        message: d.message || "(none)"
+      };
+      const res = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify(payload)
+      });
+      const json = await res.json();
+      if (json.success) {
+        form.reset();
+        setStatus("Thanks " + d.name.split(" ")[0] + "! Your request is in — we'll reach out to confirm your detail.", true);
+      } else {
+        throw new Error(json.message || "Submit failed");
+      }
+    } catch (err) {
+      setStatus("Something went wrong sending that. Please call or text 502-345-0918, or email dezhopkins22@gmail.com.", false);
+      mailtoFallback(d);
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = original;
+    }
+  });
+})();
+</script>
+</body>
+</html>
